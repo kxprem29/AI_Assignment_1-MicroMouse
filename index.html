@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Assignment_1: 22UCS184</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="controls">
+        <div>
+            <input type="number" id="boardSize" class="size-input" min="2" max="20" value="8" />
+            <button onclick="updateBoardSize()">Update Board Size</button>
+        </div>
+        <div style="margin-top: 10px;">
+            <button onclick="setMode('block')">Block Cells</button>
+            <button onclick="setMode('start')">Set Start</button>
+            <button onclick="setMode('end')">Set End</button>
+            <button onclick="findPath()">Find Path</button>
+            <button onclick="resetBoard()">Reset</button>
+        </div>
+        <div id="pathInfo" class="path-info"></div>
+    </div>
+    <div id="board" class="board"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

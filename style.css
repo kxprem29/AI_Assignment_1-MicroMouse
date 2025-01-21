@@ -1,0 +1,54 @@
+
+.board {
+    display: grid;
+    gap: 2px;
+    margin: 20px auto;
+    background: #6cc8df;
+    width: fit-content;
+}
+.cell {
+    width: 50px;
+    height: 50px;
+    background: rgb(252, 250, 250);
+    border: 1px solid #999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+    font-size: 12px;
+}
+.blocked {
+    background: #333;
+}
+.start {
+    background: green;
+    color: white;
+}
+.end {
+    background: red;
+    color: white;
+}
+.path {
+    background: rgb(183, 221, 129);
+}
+.controls {
+    text-align: center;
+    margin: 20px;
+}
+.size-input {
+    margin: 10px;
+    padding: 5px;
+}
+.path-info {
+    margin: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+.distance {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    font-size: 10px;
+}
